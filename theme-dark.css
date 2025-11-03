@@ -1,0 +1,146 @@
+
+/* =========================
+   RemNote "Boho Brown — Dark"
+   Author: ChatGPT
+   Palette (dark):
+     --cacao:          #1f1715;
+     --roast:          #2a201e;
+     --mocha:          #3a2e2a;
+     --clay:           #6b4a3f;
+     --amber:          #d9a46b;
+     --sage:           #b9b79f;
+     --linen:          #efe6d8;
+     --ink:            #fffaf3;
+*/
+:root {
+  --cacao:#1f1715;
+  --roast:#2a201e;
+  --mocha:#3a2e2a;
+  --clay:#6b4a3f;
+  --amber:#d9a46b;
+  --sage:#b9b79f;
+  --linen:#efe6d8;
+  --ink:#fffaf3;
+
+  --bg: var(--cacao);
+  --panel: var(--roast);
+  --panel-2: var(--mocha);
+  --text: var(--linen);
+  --muted: #bdaea7;
+  --link: #e5c09d;
+  --accent: var(--amber);
+  --accent-2: var(--clay);
+  --success: #7fb28f;
+  --danger: #d07a6c;
+  --shadow: 0 8px 22px rgba(0,0,0,0.35);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 22px;
+}
+
+html, body {
+  background:
+    radial-gradient(1200px 800px at 10% -10%, rgba(217,164,107,0.06), transparent 60%),
+    radial-gradient(1200px 900px at 110% 10%, rgba(185,183,159,0.05), transparent 60%),
+    var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+.panel, .document, .queue-card, .search, .sidebar, .toolbar, .popup, .menu, .tooltip {
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255,250,243,0.06);
+}
+.panel.alt, .document .callout, .queue-card.alt, .quote { background: var(--panel-2); }
+
+.toolbar {
+  display:flex; align-items:center; gap:10px; padding:10px 14px;
+  background: linear-gradient(0deg, rgba(217,164,107,0.10), rgba(217,164,107,0.10)), var(--panel);
+  border-bottom: 1px solid rgba(255,250,243,0.06);
+}
+.toolbar .title { font-weight: 700; color: var(--ink); }
+
+.sidebar { padding:10px; width:290px;
+  background: linear-gradient(180deg, rgba(58,46,42,0.65) 0%, rgba(42,32,30,0.85) 60%), var(--panel);
+}
+.sidebar .section-title {
+  font-size:12px; text-transform:uppercase; letter-spacing:1px; color: var(--muted); margin:10px 10px 6px;
+}
+.sidebar .item { display:flex; align-items:center; gap:8px; padding:8px 10px; border-radius: var(--radius-sm); cursor:pointer; color: var(--text); }
+.sidebar .item:hover { background: rgba(217,164,107,0.12); }
+.sidebar .item.active { background: rgba(217,164,107,0.18); border-left: 3px solid var(--accent); }
+
+.document { margin:18px; padding:18px 20px; border-radius: var(--radius-lg); }
+.document .doc-title { font-weight:800; font-size:24px; color: var(--ink); margin-bottom:14px; }
+.document .rem { padding:6px 8px; border-left:3px solid transparent; transition: background .18s ease, border-color .18s ease; }
+.document .rem:hover { background: rgba(217,164,107,0.08); border-left-color: var(--accent-2); }
+.document .rem .bullet{
+  width:10px;height:10px;display:inline-block;border-radius:999px;margin-right:8px;
+  background: radial-gradient(circle at 30% 30%, var(--accent), var(--sage));
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.25) inset;
+}
+.document .rem .tag{
+  font-size:12px;padding:2px 8px;background: rgba(217,164,107,0.14); color: var(--linen);
+  border:1px solid rgba(255,250,243,0.08); border-radius:999px;
+}
+.document .rem .highlight { background: linear-gradient(90deg, rgba(58,46,42,.9), rgba(42,32,30,.9)); padding: 0.1em 0.25em; border-radius: 4px; }
+
+a, .link { color: var(--link); text-decoration-color: rgba(217,164,107,0.45); }
+a:hover, .link:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.ref, .portal-ref { color: var(--accent); }
+.cloze { background: rgba(217,164,107,0.18); border-radius: 6px; padding: 1px 6px; color: var(--ink); }
+
+.checkbox {
+  width:18px;height:18px;appearance:none;outline:none;cursor:pointer;
+  border:2px solid rgba(255,250,243,0.35); border-radius:6px; background: var(--panel);
+}
+.checkbox:checked {
+  background: conic-gradient(from 90deg, var(--accent), var(--sage));
+  border-color: transparent;
+  box-shadow: 0 0 0 2px rgba(217,164,107,0.22);
+}
+
+.button, button, .btn {
+  background: linear-gradient(180deg, rgba(217,164,107,0.18), rgba(217,164,107,0.10)), var(--panel);
+  color: var(--ink); padding:8px 12px; border-radius:14px;
+  border:1px solid rgba(255,250,243,0.14); box-shadow: var(--shadow);
+}
+.button.primary, .btn.primary { border-color: rgba(217,164,107,0.55); }
+.button.primary:hover { filter: saturate(1.08) brightness(1.02); }
+
+input[type="text"], textarea, .input {
+  background: var(--panel-2);
+  border:1px solid rgba(255,250,243,0.14);
+  padding:8px 10px; border-radius:10px; color: var(--text);
+}
+input[type="text"]::placeholder { color: var(--muted); }
+
+.queue-card { margin:16px 0; padding:16px; border-radius:22px; }
+.queue-card .front, .queue-card .back {
+  padding:12px; border:1px dashed rgba(255,250,243,0.20); border-radius:14px;
+}
+.queue-card .front { background: rgba(58,46,42, 0.85); }
+.queue-card .back { background: rgba(42,32,30, 0.65); }
+.queue-card .answer-reveal { background: var(--accent); color: #1f1715; border:none; padding:8px 12px; border-radius:999px; margin-top:10px; }
+
+.table { width:100%; border-collapse:collapse; background: var(--panel); border-radius:14px; overflow:hidden; }
+.table th, .table td { padding:10px 12px; border-bottom:1px solid rgba(255,250,243,0.10); }
+.table th { background: rgba(217,164,107,0.12); text-align:left; color: var(--ink); }
+
+.menu, .popup { padding:8px; border-radius:14px; }
+.tooltip { background: var(--ink); color: var(--cacao); border:none; }
+
+* { scrollbar-color: rgba(217,164,107,0.55) transparent; scrollbar-width: thin; }
+::-webkit-scrollbar { width:10px; height:10px; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(217,164,107,0.85), rgba(185,183,159,0.85));
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+
+:focus-visible {
+  outline: 2px solid rgba(217,164,107,0.55);
+  outline-offset: 2px;
+  border-radius: 6px;
+}

@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RemNote "Boho Brown — Dark" Preview</title>
+  <link rel="stylesheet" href="theme-dark.css">
+</head>
+<body>
+  <div class="toolbar panel">
+    <div class="title">RemNote · Boho Brown (Dark Preview)</div>
+    <div class="searchbox" style="margin-left:auto">
+      <input type="text" placeholder="Search…">
+    </div>
+    <button class="button primary">New Doc</button>
+  </div>
+
+  <div style="display:flex; gap:16px; padding:14px;">
+    <aside class="sidebar panel">
+      <div class="section-title">Navigation</div>
+      <div class="item active">📘 Daily Notes</div>
+      <div class="item">🧠 Flashcards</div>
+      <div class="item">⭐ Favorites</div>
+
+      <div class="section-title">Tags</div>
+      <div class="item"><span class="tag">#anatomy</span></div>
+      <div class="item"><span class="tag">#orthopedics</span></div>
+      <div class="item"><span class="tag">#biochem</span></div>
+    </aside>
+
+    <main style="flex:1;">
+      <section class="document panel">
+        <div class="doc-title">Shoulder Impingement – Clinic Notes</div>
+
+        <div class="rem">
+          <span class="bullet"></span>
+          Pain worse at end of day; <span class="highlight">positive Neer test</span>. <a class="link" href="#">See exam</a>.
+        </div>
+        <div class="rem">
+          <span class="bullet"></span>
+          Plan: NSAIDs, activity modification, PT. <span class="tag">#plan</span>
+        </div>
+        <div class="rem">
+          <span class="bullet"></span>
+          Cue: <span class="cloze">== supraspinatus ==</span> is commonly involved.
+        </div>
+
+        <div class="queue-card panel">
+          <div class="front"><strong>Front:</strong> Which test elicits pain in shoulder impingement?</div>
+          <div class="back" style="display:block; margin-top:10px;"><strong>Back:</strong> Neer/Hawkins.</div>
+          <button class="answer-reveal">Reveal</button>
+        </div>
+
+        <table class="table">
+          <thead><tr><th>Structure</th><th>Finding</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Supraspinatus</td><td>Tender</td><td>Empty can sign</td></tr>
+            <tr><td>Subacromial bursa</td><td>Irritated</td><td>Overhead work worse</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

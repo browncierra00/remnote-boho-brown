@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 1,
+  "id": "boho-brown-theme",
+  "name": "Boho Brown \u2014 RemNote Theme",
+  "author": "CB",
+  "description": "A cozy boho-style RemNote theme in warm creams, terracotta, and cocoa. Includes tuned sidebar, document, tags, and queue styles. Light + Dark.",
+  "repoUrl": "https://github.com/browncierra00/remnote-boho-brown",
+  "version": {
+    "major": 1,
+    "minor": 1,
+    "patch": 0
+  },
+  "theme": [
+    "light",
+    "dark"
+  ],
+  "enableOnMobile": true,
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}
